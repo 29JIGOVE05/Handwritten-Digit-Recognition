@@ -5,7 +5,7 @@ The model is trained on a dataset similar to **MNIST** and is capable of recogni
 
 ---
 
-## 📌 Project Description
+## Project Description
 
 Handwritten digit recognition is a classic problem in machine learning and computer vision.  
 The objective of this project is to build a deep learning model that can accurately classify handwritten digits from images, even with variations in handwriting style.
@@ -17,7 +17,7 @@ The system supports:
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 
 - Python
 - TensorFlow / Keras
@@ -25,11 +25,9 @@ The system supports:
 - OpenCV
 - Matplotlib
 - Pandas
-- Jupyter Notebook
-
 ---
 
-## 🏗️ Model Architecture
+##  Model Architecture
 
 - Convolutional Layers for feature extraction
 - Max Pooling layers for dimensionality reduction
@@ -38,7 +36,7 @@ The system supports:
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 1. Clone the repository:
  ```bash
@@ -49,7 +47,7 @@ Install dependencies:
 pip install tensorflow numpy opencv-python matplotlib pandas
  ```
 
-📊 Output
+##  Output
 Displays predicted digit for test images
 
 Visualizes input images along with prediction
@@ -57,7 +55,7 @@ Visualizes input images along with prediction
 Achieves good accuracy on handwritten digit classification
 
 
-🎯 Objective
+##  Objective
 The main objective of this project is to:
 
 Understand CNNs for image classification
@@ -66,5 +64,5 @@ Learn image preprocessing techniques
 
 Gain hands-on experience with TensorFlow and OpenCV
 
-👤 Author
+## Author
 George Jibin Verghese
