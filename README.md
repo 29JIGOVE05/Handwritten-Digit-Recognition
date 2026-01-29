@@ -1,4 +1,4 @@
-# Handwritten-Digit-Recognition# Handwritten Digit Recognition using CNN
+# Handwritten-Digit-Recognition
 
 This project implements a **Handwritten Digit Recognition system** using a **Convolutional Neural Network (CNN)**.  
 The model is trained on a dataset similar to **MNIST** and is capable of recognizing digits (0–9) from grayscale images.
