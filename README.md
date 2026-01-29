@@ -42,7 +42,7 @@ The system supports:
  ```bash
  git clone https://github.com/your-username/Handwritten-Digit-Recognition.git
  ```
-Install dependencies: 
+2. Install dependencies: 
 ```
 pip install tensorflow numpy opencv-python matplotlib pandas
  ```
